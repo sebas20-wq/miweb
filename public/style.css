@@ -1,0 +1,134 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* --- Diseño con Imagen de Fondo (Revisar la ruta) --- */
+    background-image: url('images/fondo.jpg'); 
+    background-size: cover;
+    background-attachment: fixed; 
+    background-position: center;
+    background-color: #343a40; 
+    background-blend-mode: overlay; 
+    
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    max-width: 600px;
+    width: 100%;
+}
+
+h1, h2 {
+    color: #007bff;
+    text-align: center;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+}
+
+#form-tarea {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#input-tarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+}
+
+.input-group select, .input-group input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    flex: 1;
+}
+
+#form-tarea button {
+    padding: 12px;
+    background-color: #28a745; 
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#form-tarea button:hover {
+    background-color: #1e7e34;
+}
+
+/* --- Estilos de Agenda --- */
+
+.fecha-header {
+    background-color: #007bff; 
+    color: white;
+    padding: 10px 15px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.tarea-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border-left: 5px solid #28a745; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.tarea-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.categoria {
+    font-size: 0.85em;
+    color: #6c757d;
+    margin-left: 8px;
+    font-style: italic;
+}
+
+.hora-item {
+    font-size: 0.9em;
+    color: #dc3545; 
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.btn-eliminar {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-eliminar:hover {
+    background-color: #c82333;
+}

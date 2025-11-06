@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Tareas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Mi Gestor de Tareas 📅</h1>
+        
+        <form id="form-tarea">
+            <input type="text" id="input-tarea" placeholder="Título de la tarea..." required>
+            
+            <div class="input-group">
+                <select id="select-categoria">
+                    <option value="Trabajo">Trabajo 💼</option>
+                    <option value="Hogar">Hogar 🏠</option>
+                    <option value="Hobby">Hobby 🎨</option>
+                    <option value="Personal">Personal ✨</option>
+                    <option value="Otro" selected>Otro</option>
+                </select>
+                
+                <input type="date" id="input-fecha" title="Fecha límite">
+                <input type="time" id="input-hora" title="Hora límite">
+            </div>
+            
+            <button type="submit">Agregar Tarea</button>
+        </form>
+
+        <h2>Tareas Pendientes (Agenda):</h2>
+        <div id="lista-tareas">
+            </div>
+
+        <footer>
+            <p>Proyecto Full-Stack con persistencia de datos (Node.js + SQLite).</p>
+        </footer>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
